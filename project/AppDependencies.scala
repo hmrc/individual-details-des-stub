@@ -2,7 +2,7 @@ import sbt._
 
 object AppDependencies {
 
-  val hmrcBootstrapVersion = "10.7.0"
+  val hmrcBootstrapVersion = "10.9.0"
   val playVersion = "play-30"
 
   val compile = Seq(
@@ -11,7 +11,7 @@ object AppDependencies {
   )
 
   val test = Seq(
-    "uk.gov.hmrc"       %% s"bootstrap-test-$playVersion" % hmrcBootstrapVersion % "test, it",
-    "org.playframework" %% "play-ahc-ws-standalone"       % "3.0.7"              % "test, it"
+    "uk.gov.hmrc"       %% s"bootstrap-test-$playVersion" % hmrcBootstrapVersion  % "test, it",
+    "org.playframework" %% "play-ahc-ws-standalone"       % "3.0.14"              % "test, it"
   )
 }
